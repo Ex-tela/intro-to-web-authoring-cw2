@@ -14,8 +14,8 @@
 <body>
     <nav>
         <a href="index.html" id="logo">
-            <span class="top">florence</span>
-            <span class="bottom">city guide</span>
+            <span class="top">Florence</span>
+            <span class="bottom">City Guide</span>
         </a>
         <input type="checkbox" id="hamburger" />
         <label for="hamburger" class="menu-btn">
@@ -24,7 +24,7 @@
                 <path d="M3,8V7H20V8H3M20,12V13H3V12H20M3,17H20V18H3V17Z" />
             </svg>
         </label>
-        <ul>
+        <ul id="website-navbar">
             <li>
                 <a href="index.html">Home</a>
             </li>
@@ -41,9 +41,75 @@
     </nav>
 
     <div class="page">
-        <h1>How to get around</h1>
+        <div class="transport-page">
+            <h1 class="page-title">How to get around</h1>
+            <aside class="side-nav">
+                <ul>
+                    <li><a href="#rail">
+                            <img src="icons/Tourism-Icons_overground.svg" alt="Rail icon">Rail</a></li>
+                    <li><a href="#tram">
+                            <img src="icons/Tourism-Icons_underground.svg" alt="Metro icon">Tram</a></li>
+                    <li><a href="#bus">
+                            <img src="icons/Tourism-Icons_bus.svg" alt="Bus icon">Bus</a></li>
+                    <li><a href="#taxi">
+                            <img src="icons/Tourism-Icons_car.svg" alt="Taxi icon">Taxi</a></li>
+                </ul>
+            </aside>
 
-        <p>aaaaa</p>
+            <main class="transport-content">
+
+                <section id="rail">
+                    <h2>
+                        Rail
+                    </h2>
+                    <p>The main railway station in Florence is Firenze Santa Maria Novella. It is located at the heart
+                        of the city, being a short walk away from many grand attractions. The station is also connected
+                        to many of Italy's may hubs, such as Milan, Rome, Venice and Bologna, but also to smaller nearby
+                        towns. This makes possible to visit Florence from anywhere in Europe if you aren't flying.</p>
+                    <p>Make sure to buy tickets in advance for lower fares on high-speed trains as these are very
+                        popular, specially at peak.</p>
+                </section>
+
+                <section id="tram">
+                    <h2>
+                        Tram
+                    </h2>
+                    <p>Even though Florence does not have a metro system, it has a modern expanding tram network that
+                        can get you to suburbs and transport hubs, such as the airport. This can be particularly helpful
+                        for people who are staying out of town and also are a good option in the summer heat as they
+                        come equipped with aircon.</p>
+                    <p>Note: You may board without a ticket as long as you are paying for your fare using a contactless
+                        card. Otherwise they must be purchased previously at the automated machines available in every
+                        stop.</p>
+                </section>
+
+                <section id="bus">
+                    <h2>
+                        Bus
+                    </h2>
+                    <p>Buses are the most accessible transport in Florence (second most, if you consider walking) as
+                        they are both more widely available around town and cost the least, when comparing to a taxi or
+                        car rental. Just like trams, they are great for reaching further, out of town spots and
+                        attractions.</p>
+                    <p>You are able to get your tickets onboard, in tobacco shops, mobile app, ticket machines or simply
+                        paying with a contactless method inside. Please note that buying a ticket onboard may vary
+                        depending on availability and may cost almost twice as much.</p>
+                </section>
+
+                <section id="taxi">
+                    <h2>
+                        Taxi
+                    </h2>
+                    <p>Taxis may be the most expensive travel method, but it is likely the most available one. It is also 
+                        particularly convenient when you are travelling at night or when carrying heavy
+                        luggage.</p>
+
+                    <p>Make sure to stay safe by only getting a taxi from an official taxi rank.</p>
+                </section>
+
+            </main>
+
+        </div>
     </div>
 </body>
 
