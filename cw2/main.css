@@ -339,8 +339,10 @@ p {
     font-weight: 400;
     transform: scale(1.1);
 }
-
-
+#tips-content p{
+    padding-bottom: 1.5rem;
+    padding-top: .5rem;
+}
 @media screen and (max-width: 900px) {
 
     .menu-btn {
