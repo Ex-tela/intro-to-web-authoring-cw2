@@ -339,10 +339,35 @@ p {
     font-weight: 400;
     transform: scale(1.1);
 }
-#tips-content p{
+
+#tips-content p {
     padding-bottom: 1.5rem;
     padding-top: .5rem;
 }
+
+footer {
+    background-color: #2d2320;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem clamp(1rem, 5vw, 4rem);
+}
+
+footer p {
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+footer a:hover {
+    transform: scale(1.1);
+    font-weight: 500;
+}
+
 @media screen and (max-width: 900px) {
 
     .menu-btn {
