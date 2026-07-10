@@ -353,13 +353,18 @@ footer {
     padding: 1.5rem clamp(1rem, 5vw, 4rem);
 }
 
+footer div {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
 footer p {
     color: white;
 }
 
 footer a {
     color: white;
-    text-decoration: none;
     transition: transform 0.2s ease;
 }
 
